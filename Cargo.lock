@@ -309,25 +309,6 @@ dependencies = [
 
 [[package]]
 name = "notify"
-version = "8.2.2"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c41a04a5f59df9322cc657286dd2d79f90816119b22c5f847607c850110205ab"
-dependencies = [
- "bitflags",
- "inotify",
- "kqueue",
- "libc",
- "log",
- "mio",
- "notify-types",
- "objc2-core-foundation",
- "objc2-core-services",
- "walkdir",
- "windows-sys",
-]
-
-[[package]]
-name = "notify"
 version = "9.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "5482d5bd11b91a337521980e5d52fe115bdccfb4c217099daaf0abd69159dc4e"
@@ -353,7 +334,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "2ce20d2a4f7b6929982f96f746c979fbb7450194350c88694b398aec6b73eae2"
 dependencies = [
  "log",
- "notify 9.0.0",
+ "notify",
  "notify-types",
 ]
 
@@ -442,7 +423,7 @@ dependencies = [
  "colored",
  "ctrlc",
  "include_dir",
- "notify 8.2.2",
+ "notify",
  "notify-debouncer-mini",
  "serde",
  "serde_json",
